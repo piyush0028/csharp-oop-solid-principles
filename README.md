@@ -61,7 +61,7 @@ Each principle folder contains a **violation** example and a **fix** example sid
 
 1. Clone the repository
    ```bash
-   git clone https://github.com/your-username/csharp-oop-solid-principles.git
+   git clone https://github.com/piyush0028/csharp-oop-solid-principles.git
    ```
 2. Open the project in Visual Studio or VS Code
 3. Navigate to any principle folder and run the `.csx` file or the console project
